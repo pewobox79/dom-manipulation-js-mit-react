@@ -1,0 +1,18 @@
+:root {
+  font: 1rem/1.6 system-ui, sans-serif;
+  color: #172b32;
+  background: #f3f6f7;
+}
+
+body { margin: 0; padding: 1.25rem; }
+main { max-width: 46rem; margin: 2rem auto; }
+a { color: #085773; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: .65rem; text-align: left; border-bottom: 1px solid #c0cdd1; }
+button, input { font: inherit; }
+button { padding: .25rem .65rem; cursor: pointer; }
+ul { padding-left: 1.5rem; }
+li { padding: .35rem; margin-block: .25rem; }
+.is-present { background: #d7f5e1; }
+.demo-button { background: peachpuff; }
+#demo-host, #react-shadow-host { margin-block: .75rem; }
