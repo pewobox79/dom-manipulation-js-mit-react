@@ -12,6 +12,7 @@ export default defineConfig({
         "loesung/vanilla.html",
         "loesung/react.html",
         "loesung/shadow.html",
+        "introduction/introduction.html",
       ].map((file) => resolve(import.meta.dirname, file)),
     },
   },
